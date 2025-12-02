@@ -1,0 +1,6 @@
+train: D:\March-2025\project\office\Weed_Detection\datasets\images\train_augment
+val: D:\March-2025\project\office\Weed_Detection\datasets\images\valid
+test: D:\March-2025\project\office\Weed_Detection\datasets\images\test
+
+nc: 3  # Sınıf sayısı (lettuce, purslane, chenopodium)
+names: ['Blacknightsade', 'Cotton', 'Tomato']  # Sınıf isimleri
